@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom global styles */
+:root {
+  --vydra-bg: #0f172a;
+  --vydra-accent: #7c3aed;
+}
+
+/* make root & body full height (helps some layouts) */
+html, body, #root {
+  height: 100%;
+}
+
+/* optional small helpers */
+.bg-vydra {
+  background: linear-gradient(180deg, #0f172a, #111827);
+}
+
+/* Example: ensure links keep expected contrast */
+a { color: inherit; text-decoration: none; }
